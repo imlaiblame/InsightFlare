@@ -38,12 +38,12 @@ deleted_classes = ["DiagnosticsSampler"]
 [[d1_databases]]
 binding = "DB"
 database_name = "insightflare"
-database_id = "YOUR_D1_ID" # Change this to your own D1 database ID
+database_id = "9bfe5462-641c-4f68-b40d-0b949b656b6d" # Change this to your own D1 database ID
 migrations_dir = "./migrations"
 
 [[kv_namespaces]]
 binding = "SITE_SETTINGS_KV"
-id = "YOUR_KV_ID" # Change this to your own KV namespace ID
+id = "bf580547107a4b79bb3fdadc1df7d0b1" # Change this to your own KV namespace ID
 
 [[analytics_engine_datasets]]
 binding = "REQUEST_ANALYTICS"
